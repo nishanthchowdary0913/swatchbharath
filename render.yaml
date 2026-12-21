@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: swachh-bharat-website
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: .
